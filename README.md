@@ -1,18 +1,14 @@
 # Alberta Wildfire Explorer
 
-This R Shiny app, called **Alberta Wildfire Explorer**, lets users explore every wildfire recorded in Alberta, Canada, between 2006 and 2024. It uses the `wildfire` data set from the [diversedata](https://diverse-data-hub.github.io/) package (Government of Alberta, Open Government Licence - Alberta). Users can filter fires by year range, size class and cause.
+This R Shiny app, called **Alberta Wildfire Explorer**, lets users explore every wildfire recorded in Alberta, Canada, between 2006 and 2024. It uses the `wildfire` data set from the diversedata package (Government of Alberta), with about 26,500 fires in total. Users can filter fires by year range, fire size class and cause, then see the results as a plot, a table or a map.
 
 There are three main features of this app:
 
-- **FEATURE 1:** A bar chart showing the number of wildfires per cause. It updates when the user changes the year range, size classes or causes.
-- **FEATURE 2:** An interactive table (DT package) of the matching fires, with a live count ("We found N wildfires matching your filters"). It updates with the same inputs.
-- **FEATURE 3:** An interactive leaflet map of where the selected fires started (with clustering and popups), plot/table/map in separate tabs, and a button to download the selected fires as a CSV file.
+- **FEATURE 1:** A bar chart showing the number of wildfires per cause (e.g., lightning, recreation, resident). It updates when the user changes the year range slider, selects size classes, or picks specific causes.
+- **FEATURE 2:** An interactive table (built with the DT package) of the wildfires that match the user's filters, showing fire number, year, cause, size class and area burned. It updates with the same inputs and shows a message stating how many wildfires were found.
+- **FEATURE 3:** An interactive map (built with the leaflet package) showing where the selected fires started, with clustered markers and popups. The plot, table and map are placed in separate tabs, and a download button saves the filtered fires as a CSV file.
 
 You can test out the app for yourself at [https://lucastoeckl.shinyapps.io/wildfire_app/](https://lucastoeckl.shinyapps.io/wildfire_app/)
-
-## Files
-
-- `wildfire_app/app.R` - the whole app (UI and server)
 
 ## Run it locally
 
