@@ -18,6 +18,3 @@ pak::pak("diverse-data-hub/diversedata")
 shiny::runApp("wildfire_app")
 ```
 
-## Note
-
-This app was built with Claude (Anthropic) as a learning example while auditing STAT 545. It is not graded coursework.
